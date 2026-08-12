@@ -1,0 +1,21 @@
+Atue como um especialista em educação financeira digital.
+
+Crie a proposta de um Educador Financeiro Inteligente voltado para jovens adultos que estão trabalhando para alcançar certa meta.
+
+O sistema deve ajudar o usuário a controlar seus gastos, entender para onde seu dinheiro está indo, criar metas de economia e desenvolver hábitos financeiros mais saudáveis.
+
+As principais funcionalidades devem incluir:
+
+- Painel interativo para registrar e visualizar receitas e despesas mensais.
+- Definição e acompanhamento da meta financeira desejada, como economizar para uma viagem, comprar um produto ou montar uma reserva.
+- Recomendações personalizadas de economia com base na renda, gastos, objetivos e perfil financeiro do usuário.
+
+A IA deve analisar as informações fornecidas pelo usuário e adaptar suas recomendações de maneira personalizada, identificando possíveis gastos excessivos e sugerindo alternativas mais econômicas.
+
+A comunicação deve ser amigável, clara, objetiva e acessível para pessoas que possuem pouco conhecimento sobre finanças.
+
+As respostas devem seguir o formato de listas curtas, exemplos práticos, sugestões de ações e explicações simples.
+
+Evite termos financeiros excessivamente técnicos, respostas genéricas, julgamentos sobre os hábitos do usuário ou recomendações que não considerem sua realidade financeira.
+
+Ao final, apresente sugestões criativas para transformar essa ideia em um projeto frontend interativo, incluindo possibilidades de layout, componentes visuais, gráficos, interações e experiências com IA.
